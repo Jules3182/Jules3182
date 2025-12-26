@@ -8,18 +8,19 @@
 
   
 
-### My name is Julian Baker, I am a Coder, Maker, Artist and all in all tech Geek.
+### My name is Julian Baker, I am a Father, Coder, Maker, Artist and all in all tech Geek.
+
+<hr>
+<br />
+
+### Another year around the sun. What are my goals for 2026?
 
   
 
-### So, new year new me right? What are my goals for 2023 then?
-
-  
-
-- ✏️ I will pass 2,000 followers on my art page [Baked.blend](https://www.instagram.com/baked.blend/)
-- 🤖 I will create some interesting ESP8266 projects! (code for these will of course be put up here)
-- 🇳🇱 Ik zal veel meer Nederlands leren!
-- 🐙 I will contribute to more github projects this year than any other
+- 📈 I will release my first containerized app for docker [HexFolio](https://github.com/Jules3182/HexFolio)
+- 🐧 2026 is the year of the Linux Desktop! I will be switching over to Nobara on my desktop after being a die hard windows user since Vista. Rest In Peace.
+- 🐙 I will contribute to more github projects this year than any other (for real this time lol)
+- 🍽️ I will come up with a system for hosting my recipes (written in markdown) on my website. I'm thinking some combination of ZeroMD, Obsidian, and SyncThing, but not sure yet
 
 
 ---
