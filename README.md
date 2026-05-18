@@ -1,3 +1,4 @@
+![Nobara Linux Badge](https://img.shields.io/badge/Nobara%20Linux-000?logo=nobaralinux&logoColor=fff&style=for-the-badge)![Hyprland Badge](https://img.shields.io/badge/Hyprland-58E1FF?logo=hyprland&logoColor=000&style=for-the-badge)![Ghostty Badge](https://img.shields.io/badge/Ghostty-3551F3?logo=ghostty&logoColor=fff&style=for-the-badge)![Blender Badge](https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=fff&style=for-the-badge)![NVIDIA Badge](https://img.shields.io/badge/NVIDIA-76B900?logo=nvidia&logoColor=fff&style=for-the-badge)![Obsidian Badge](https://img.shields.io/badge/Obsidian-7C3AED?logo=obsidian&logoColor=fff&style=for-the-badge)![Mullvad Badge](https://img.shields.io/badge/Mullvad-294D73?logo=mullvad&logoColor=fff&style=for-the-badge)
 # Welcome to my Github Page, please, take a seat.
 
 ![Cool Art](https://github.com/Jules3182/Jules3182/blob/main/ASCIICODE2.png?raw=true)
