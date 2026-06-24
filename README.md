@@ -5,11 +5,7 @@
 
 ---
 
-<br />
-
-  
-
-### My name is Julian Baker, I am a Father, Coder, Maker, Artist and all in all tech Geek.
+### My name is Julian Baker, I am a Father, Coder, Maker, Artist, and all in all tech Geek.
 
 <hr>
 <br />
@@ -19,11 +15,12 @@
   
 <img src="https://github.com/Jules3182/Jules3182/blob/main/ASCIIPLANT.png?raw=true" width="30%" align="left">
 
-- 📈 I will release my first containerized app for docker [HexFolio](https://github.com/Jules3182/HexFolio)
-- 🐧 2026 is the year of the Linux Desktop! I switched over to Nobara on my desktop after being a die hard windows user since Vista. Rest In Peace. You can check out my dotfiles [here](https://github.com/Jules3182/dotfiles)!
-- 🐙 I will contribute to more github projects this year than any other (for real this time lol)
-- 🍽️ I will come up with a system for hosting my recipes (written in markdown) on my website. I'm thinking some combination of ZeroMD, Obsidian, and SyncThing, but not sure yet
-
+- I will release my first containerized app for docker [HexFolio](https://github.com/Jules3182/HexFolio)
+- 2026 is the year of the Linux Desktop! I switched over to Nobara on my desktop after being a die hard windows user since Vista. Rest In Peace. You can check out my dotfiles [here](https://github.com/Jules3182/dotfiles)!
+- I will contribute to more github projects this year than any other (for real this time lol)
+- I will come up with a system for hosting my recipes (written in markdown) on my website. I'm thinking some combination of ZeroMD, Obsidian, and SyncThing, but not sure exactly how they will fit together yet
+- I will obtain IT Certifications, namely the CompTIA Network+ and Linux+
+- I will rebuild my homelab to be better than ever (Keep an eye out for resources I put up here)
 
 ---
 
